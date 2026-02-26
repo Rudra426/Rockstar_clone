@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+        <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll/bundled/locomotive-scroll.min.js"></script>
+    <script>
+        const locomotiveScroll = new LocomotiveScroll();
+    </script>
+
+    
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="wrapper">
+
+        <nav>
+            <div class="logo">
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path class="_1ffvzhu3" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M8.61511 10.9978H12.5848C14.3845 10.9978 15.9421 10.4507 15.9421 8.44939C15.9421 6.86148 14.5745 6.52423 13.2595 6.52423H9.56608L8.61511 10.9978ZM24.3357 21.6949H30.6663L24.9533 25.6406L25.8771 31.8581L20.9272 28.1057L14.2842 32.0001L17.3902 25.4102C17.3902 25.4102 13.7775 21.6513 13.7803 21.6513C13.5374 21.3314 13.4563 20.5073 13.4563 20.1527C13.4563 19.7045 13.4849 19.2505 13.5155 18.7669C13.5503 18.2159 13.5875 17.6266 13.5875 16.9637C13.5875 15.3278 12.8632 14.4723 11.0925 14.4723H7.77269L6.32717 21.2249H1.33301L5.30462 2.66675H14.7029C18.1954 2.66675 20.861 3.52407 20.861 7.47735C20.861 10.2601 19.4884 12.2367 16.4605 12.6517V12.7051C17.8843 13.0428 18.4177 14.0037 18.4177 15.7946C18.4177 16.5095 18.3959 17.1369 18.3754 17.7271C18.3572 18.2511 18.34 18.7456 18.34 19.246C18.34 19.8873 18.507 20.9355 18.9277 21.6513H19.6215L23.3316 15.4672L24.3357 21.6949ZM23.5498 22.6019H27.7512L23.9634 25.217L24.6402 29.7765L20.9957 27.0111L16.3688 29.7218L18.4869 25.2341L15.9114 22.5578H20.1458L22.8244 18.093L23.5498 22.6019Z"
+                        fill="currentcolor"></path>
+                    <path class="_1ffvzhu4" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M8.61511 10.9978H12.5848C14.3845 10.9978 15.9421 10.4507 15.9421 8.44939C15.9421 6.86148 14.5745 6.52423 13.2595 6.52423H9.56608L8.61511 10.9978ZM24.3357 21.6949H30.6663L24.9533 25.6406L25.8771 31.8581L20.9272 28.1057L14.2842 32.0001L17.3902 25.4102C17.3902 25.4102 13.7775 21.6513 13.7803 21.6513C13.5374 21.3314 13.4563 20.5073 13.4563 20.1527C13.4563 19.7045 13.4849 19.2505 13.5155 18.7669C13.5503 18.2159 13.5875 17.6266 13.5875 16.9637C13.5875 15.3278 12.8632 14.4723 11.0925 14.4723H7.77269L6.32717 21.2249H1.33301L5.30462 2.66675H14.7029C18.1954 2.66675 20.861 3.52407 20.861 7.47735C20.861 10.2601 19.4884 12.2367 16.4605 12.6517V12.7051C17.8843 13.0428 18.4177 14.0037 18.4177 15.7946C18.4177 16.5095 18.3959 17.1369 18.3754 17.7271C18.3572 18.2511 18.34 18.7456 18.34 19.246C18.34 19.8873 18.507 20.9355 18.9277 21.6513H19.6215L23.3316 15.4672L24.3357 21.6949ZM23.5498 22.6019H27.7512L23.9634 25.217L24.6402 29.7765L20.9957 27.0111L16.3688 29.7218L18.4869 25.2341L15.9114 22.5578H20.1458L22.8244 18.093L23.5498 22.6019Z"
+                        fill="currentcolor"></path>
+                    <path class="" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M8.61511 10.9978H12.5848C14.3845 10.9978 15.9421 10.4507 15.9421 8.44939C15.9421 6.86148 14.5745 6.52423 13.2595 6.52423H9.56608L8.61511 10.9978ZM24.3357 21.6949H30.6663L24.9533 25.6406L25.8771 31.8581L20.9272 28.1057L14.2842 32.0001L17.3902 25.4102C17.3902 25.4102 13.7775 21.6513 13.7803 21.6513C13.5374 21.3314 13.4563 20.5073 13.4563 20.1527C13.4563 19.7045 13.4849 19.2505 13.5155 18.7669C13.5503 18.2159 13.5875 17.6266 13.5875 16.9637C13.5875 15.3278 12.8632 14.4723 11.0925 14.4723H7.77269L6.32717 21.2249H1.33301L5.30462 2.66675H14.7029C18.1954 2.66675 20.861 3.52407 20.861 7.47735C20.861 10.2601 19.4884 12.2367 16.4605 12.6517V12.7051C17.8843 13.0428 18.4177 14.0037 18.4177 15.7946C18.4177 16.5095 18.3959 17.1369 18.3754 17.7271C18.3572 18.2511 18.34 18.7456 18.34 19.246C18.34 19.8873 18.507 20.9355 18.9277 21.6513H19.6215L23.3316 15.4672L24.3357 21.6949ZM23.5498 22.6019H27.7512L23.9634 25.217L24.6402 29.7765L20.9957 27.0111L16.3688 29.7218L18.4869 25.2341L15.9114 22.5578H20.1458L22.8244 18.093L23.5498 22.6019Z"
+                        fill="currentcolor"></path>
+                </svg>
+            </div>
+
+            <div class="menu">
+                <button class="headmenu">GAMES <i class="fa-solid fa-angle-up game-arrow"></i></button>
+                <button class="headmenu">NEWSWIRE</button>
+                <button class="headmenu">VIDEOS</button>
+                <button class="headmenu">DOWNLOADS</button>
+                <a href="https://store.rockstargames.com/" target="_blank"><button class="headmenu">STORE <i
+                            class="fa-solid fa-arrow-right cross-arrow"></i></button></a>
+                <a href="https://support.rockstargames.com/" target="_blank"><button class="headmenu">SUPPORT <i
+                            class="fa-solid fa-arrow-right cross-arrow"></i></button></a>
+            </div>
+
+            <div class="navright">
+                <button class="launcher">Get Launcher</button>
+                <i class="fa-brands fa-sistrix"></i>
+                <i class="fa-regular fa-user"></i>
+            </div>
+        </nav>
+
+        <div class="hero">
+
+            <div class="back">
+                <div class="imgbox img1">
+                    <div class="overlay">
+                        <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/7BrIhaGqIHpiIYIVrCfxpg/68f1d812aedc201e6628207ded540405/7BrIhaGqIHpiIYIVrCfxpg.jpg?w=3840&fm=webp"
+                            alt="">
+                        <div class="imgboxcont">
+                            <div class="contimg">
+                                <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/6FHkBBzaWABX2R5OwR39In/a1d34101595d7c05501769508293d4c0/6FHkBBzaWABX2R5OwR39In.svg"
+                                    alt="">
+
+                            </div>
+                            <div class="textcont">
+                                <h4>GRAND THEFT AUTO ONLINE</h4>
+                                <h1>A Safehouse in the Hills Now Available</h1>
+
+                                <div class="buttonbox">
+                                    <a
+                                        href="https://www.rockstargames.com/?view=gta-online-a-safehouse-in-the-hills-trailer"><button
+                                            class="img1button"><i class="fa-solid fa-play"></i> Watch
+                                            Trailer</button></a>
+                                    <a href="https://www.rockstargames.com/gta-online/mansions"><button
+                                            class="learn">Learn More</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="imgbox img2">
+                    <div class="overlay">
+
+                        <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/1QMadlYYtWEZV6ey3eoArf/17e53a52274886fd138bf9618930cafc/1QMadlYYtWEZV6ey3eoArf.jpg?w=3840&fm=webp"
+                            alt="">
+                    </div>
+                    <div class="imgboxcont">
+                        <div class="contimg">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/vH3cmDeyYwZAfOSRrFzF7/a647ee83433be34607363ef254639604/vH3cmDeyYwZAfOSRrFzF7.svg"
+                                alt="">
+                        </div>
+                        <div class="textcont">
+                            <h4>GRAND THEFT AUTO VI</h4>
+                            <h1>Trailer 2</h1>
+
+                            <div class="buttonbox">
+                                <a
+                                    href="https://www.rockstargames.com/?view=gta-online-a-safehouse-in-the-hills-trailer"><button
+                                        class="img2button"><i class="fa-solid fa-play"></i> Watch Trailer</button></a>
+                                <a href="https://www.rockstargames.com/gta-online/mansions"><button
+                                        class="learn">Explore Leionida</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="imgbox img3">
+                    <div class="overlay">
+
+                        <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/3jFyJ9lHhtxICL2fns43K4/f70270c3f379811a22d25440ca8e0ea8/3jFyJ9lHhtxICL2fns43K4.jpg?w=3840&fm=webp"
+                            alt="">
+                    </div>
+
+                    <div class="imgboxcont">
+                        <div class="contimg">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/2IH9uS8W9A8OQTKHzxBzqd/4a9fb36edd415f4fb59000c17e510e9a/2IH9uS8W9A8OQTKHzxBzqd.svg"
+                                alt="">
+                        </div>
+                        <div class="textcont third">
+                            <h4>GRAND THEFT AUTO V</h4>
+                            <h1>Experience GTAV Enhanced:
+                                The Best Version on PC</h1>
+
+                            <div class="buttonbox">
+                                <a
+                                    href="https://www.rockstargames.com/?view=gta-online-a-safehouse-in-the-hills-trailer"><button
+                                        class="img1button"><i class="fa-solid fa-play"></i> Watch Trailer</button></a>
+                                <a href="https://www.rockstargames.com/gta-online/mansions"><button class="learn">Learn
+                                        More</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="imgbox img1">
+                    <div class="overlay">
+                        <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/7BrIhaGqIHpiIYIVrCfxpg/68f1d812aedc201e6628207ded540405/7BrIhaGqIHpiIYIVrCfxpg.jpg?w=3840&fm=webp"
+                            alt="">
+                        <div class="imgboxcont">
+                            <div class="contimg">
+                                <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/6FHkBBzaWABX2R5OwR39In/a1d34101595d7c05501769508293d4c0/6FHkBBzaWABX2R5OwR39In.svg"
+                                    alt="">
+
+                            </div>
+                            <div class="textcont">
+                                <h4>GRAND THEFT AUTO ONLINE</h4>
+                                <h1>A Safehouse in the Hills Now Available</h1>
+
+                                <div class="buttonbox">
+                                    <a
+                                        href="https://www.rockstargames.com/?view=gta-online-a-safehouse-in-the-hills-trailer"><button
+                                            class="img1button"><i class="fa-solid fa-play"></i> Watch
+                                            Trailer</button></a>
+                                    <a href="https://www.rockstargames.com/gta-online/mansions"><button
+                                            class="learn">Learn More</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="imgbox img2">
+                    <div class="overlay">
+
+                        <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/1QMadlYYtWEZV6ey3eoArf/17e53a52274886fd138bf9618930cafc/1QMadlYYtWEZV6ey3eoArf.jpg?w=3840&fm=webp"
+                            alt="">
+                    </div>
+                    <div class="imgboxcont">
+                        <div class="contimg">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/vH3cmDeyYwZAfOSRrFzF7/a647ee83433be34607363ef254639604/vH3cmDeyYwZAfOSRrFzF7.svg"
+                                alt="">
+                        </div>
+                        <div class="textcont">
+                            <h4>GRAND THEFT AUTO VI</h4>
+                            <h1>Trailer 2</h1>
+
+                            <div class="buttonbox">
+                                <a
+                                    href="https://www.rockstargames.com/?view=gta-online-a-safehouse-in-the-hills-trailer"><button
+                                        class="img2button"><i class="fa-solid fa-play"></i> Watch Trailer</button></a>
+                                <a href="https://www.rockstargames.com/gta-online/mansions"><button
+                                        class="learn">Explore Leionida</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="imgbox img3">
+                    <div class="overlay">
+
+                        <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/3jFyJ9lHhtxICL2fns43K4/f70270c3f379811a22d25440ca8e0ea8/3jFyJ9lHhtxICL2fns43K4.jpg?w=3840&fm=webp"
+                            alt="">
+                    </div>
+
+                    <div class="imgboxcont">
+                        <div class="contimg">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/2IH9uS8W9A8OQTKHzxBzqd/4a9fb36edd415f4fb59000c17e510e9a/2IH9uS8W9A8OQTKHzxBzqd.svg"
+                                alt="">
+                            <div class="textcont third">
+                                <h4>GRAND THEFT AUTO V</h4>
+                                <h1>Experience GTAV Enhanced: The Best Version on PC</h1>
+
+                                <div class="buttonbox">
+                                    <a
+                                        href="https://www.rockstargames.com/?view=gta-online-a-safehouse-in-the-hills-trailer"><button
+                                            class="img1button"><i class="fa-solid fa-play"></i> Watch
+                                            Trailer</button></a>
+                                    <a href="https://www.rockstargames.com/gta-online/mansions"><button
+                                            class="learn">Learn More</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div class="section2">
+            <div class="rightbox">
+                <div class="VIlogo">
+                    <img src="https://media-rockstargames-com.akamaized.net/tina-uploads/posts/ak3ak31a49a221/c8c033070a0bfb2e3ec6ae7ff047ebe8ec551326.jpg?im=Resize,width=1200"
+                        alt="">
+                </div>
+                <div class="textarea">
+                    <h3>GRAND THEFT AUTO VI</h3>
+                    <h1>Grand Theft Auto VI is Now Set to Launch November 19, 2026</h1>
+
+                    <p>November 6,2025</p>
+                </div>
+            </div>
+            <div class="leftbox">
+                <div class="box">
+                    <img src="https://media-rockstargames-com.akamaized.net/tina-uploads/posts/75949277o5977k/02940229631269e10a07a8370427ad6a1ee99e8e.jpg?im=Resize,width=600"
+                        alt="">
+                    <div class="textdata">
+                        <h5>GTA ONLINE</h5>
+                        <h3>Bikers Earn Double on Counterfeit Cash and Completing Street Dealer ...</h3>
+                        <p>February 19,2026</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <img src="https://media-rockstargames-com.akamaized.net/tina-uploads/posts/4k1255o1295k32/d806f6f0dc3d8f1139a8cfb55002257e908da310.jpg?im=Resize,width=600"
+                        alt="">
+
+                    <div class="textdata">
+                        <h5>GTA ONLINE</h5>
+                        <h3>Cozy Up in the New Grotti Itali Classic</h3>
+                        <p>February 12,2026</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <img src="https://media-rockstargames-com.akamaized.net/tina-uploads/posts/9k2493k3k115o8/ec0db573929c65097ace2953483a0efaa42ceb04.jpg?im=Resize,width=600"
+                        alt="">
+                    <div class="textdata">
+                        <h5>GTA ONLINE</h5>
+                        <h3>Get a Free Dewbauchee Champion Supercar and Early Access to the Grotti It ...</h3>
+                        <p>February 5,2026</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <img src="https://media-rockstargames-com.akamaized.net/tina-uploads/posts/75318ak27ok97k/44a668f61215254816db9fdf3fc77d6f63256691.jpg?im=Resize,width=600"
+                        alt="">
+                    <div class="textdata">
+                        <h5>RED DEAD ONLINE</h5>
+                        <h3>Crime Pays in Red Dead Online with Triple Rewards on Blood Money ...</h3>
+                        <p>February 3,2026</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section3">
+            <div class="videoformat">
+                <video src="2V5ssMdubVt4qbNfS17xsG.mp4" autoplay muted loop></video>
+
+                <div class="overbox">
+
+                    <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/4QSW0TY5u6qryUUFxEc22K/b43c2ce1377474e948cdcb939dbf7bc1/4QSW0TY5u6qryUUFxEc22K.svg" alt="">
+                    <div class="vidboxcont">
+                        <h3 class="vidhead"><span>Games /</span> Grand Theft Auto Online</h3>
+                        <h3>Explore GTA Online, a dynamic world for up to 30 players, featuring all updates and content
+                            since launch, playable solo or with friends.</h3>
+                        <div class="vidboxbottomline">
+                            <button class="vidbutton"><i class="fa-solid fa-play"></i> Watch Trailer</button>
+                            <button class="learn">Learn More</button>
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/3CPRzYgo7ybMlp7eXa2dgS/c92350168a1b974de5a2412414589c40/PS5_Logo_KO.svg"  alt="">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/5u64tB9rH9SOzi3K3PHTWM/a63c7e43c34447a6f1ed65a5055f62bb/PS4_Logo_Full_KO.svg"  alt="">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/51vCkF1nOWKpbMjt3YC0Em/2aa609e7da5f1b06a65b64c05b3e1fb8/XBSXS_Horz_White.svg"  alt="">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/51vCkF1nOWKpbMjt3YC0Em/2aa609e7da5f1b06a65b64c05b3e1fb8/XBSXS_Horz_White.svg"  alt="">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/6Q5fZNRAzSeWXz7oJmGsRQ/6f6d26baa08194424a5422de9d18edeb/pc.svg"  alt="">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="section4">
+            <h1>Jump Into GTA Online</h1>
+            <div class="fourboxcont">'
+                <div class="fourbox">
+                    <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/25sJWjQ2ylc7CBbgMETkEB/04a0db681f9b2e8c022dbb1d52a8747e/25sJWjQ2ylc7CBbgMETkEB.jpg?w=3840&fm=webp" alt="" class="fourback">
+                        <div class="fourcont fourcont1">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/5eBHoDfTOcVnKNIKwBJuyp/5aeea419dcf5c91380f1c0330c8418c5/5eBHoDfTOcVnKNIKwBJuyp.svg" alt="">
+                            <p>The premium Membership for GTA Online players.</p>
+                            <button class="learn fourlearn">Learn More</button>
+                        </div>
+                </div>
+                <div class="fourbox">
+<img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/6nY4AtY7bUdS4cVwNpxTQk/d214ca0eb4ac8d78ea1db415a6172f24/6nY4AtY7bUdS4cVwNpxTQk.jpg?w=3840&fm=webp" alt=""  class="fourback">
+                 <div class="fourcont fourcont2">
+                            <p>Create your own personalized license plates.</p>
+                            <button class="learn create">Create Now</button>
+                        </div>
+</div>
+                <div class="fourbox">
+<img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/2j1NNlENKPDLPAbLfxsBEA/52df11817aa76d3d2af7ae7c072a647f/2j1NNlENKPDLPAbLfxsBEA.jpg?w=3840&fm=webp" alt=""  class="fourback">
+                <div class="fourcont fourcont3">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/6FHkBBzaWABX2R5OwR39In/a1d34101595d7c05501769508293d4c0/6FHkBBzaWABX2R5OwR39In.svg" alt="" id="gtaonfourbox">
+                            <button class="learn fourlearn">Watch Trailer</button>
+                        </div>
+
+</div>
+                <div class="fourbox">
+<img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/48ERQJQeRmd5938L6yZnl3/49eaa00a1c362892528e212579d72ed3/48ERQJQeRmd5938L6yZnl3.jpg?w=3840&fm=webp" alt=""  class="fourback">
+               <div class="fourcont fourcont2">
+                            <p>See all the challenges that you've completed in your GTA Online Career.</p>
+                            <button class="learn create">Create Now</button>
+                        </div>
+</div>
+            </div>
+        </div>
+
+        <div class="section5">
+            <div class="videoformat">
+                <video src="C5yfxcfKIPK7qG9yXGnwA.mp4" autoplay muted loop></video>
+
+                <div class="overbox">
+
+<img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/4HNUmY79TNRzJESJhGRcyN/ca56f393023e92bc6d48da5df3187994/4HNUmY79TNRzJESJhGRcyN.svg" alt="" class="rdron">                    
+<div class="vidboxcont vidboxcont2">
+                        <h3 class="vidhead"><span>Games / </span> Red Dead Online</h3>
+                        <h3>Join millions of fellow players in the American West and experience a world now packed with years' worth of new features, gameplay, and additional enhancements.</h3>
+                        <div class="vidboxbottomline">
+                            <button class="vidbutton"><i class="fa-solid fa-play"></i> Watch Trailer</button>
+                            <button class="learn">Learn More</button>
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/5u64tB9rH9SOzi3K3PHTWM/a63c7e43c34447a6f1ed65a5055f62bb/PS4_Logo_Full_KO.svg"  alt="">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/51vCkF1nOWKpbMjt3YC0Em/2aa609e7da5f1b06a65b64c05b3e1fb8/XBSXS_Horz_White.svg"  alt="">
+                            <img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/6Q5fZNRAzSeWXz7oJmGsRQ/6f6d26baa08194424a5422de9d18edeb/pc.svg"  alt="">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="section6">
+            <h1>Jump Into Red Dead Online</h1>
+            <div class="fourboxcont">'
+                <div class="fourbox">
+<img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/7zWlqRSRxskaCtBi6CfNp/80268ca56c4c287d4694ccd652f7ebec/7zWlqRSRxskaCtBi6CfNp.png?w=3840&fm=webp" alt=""  class="fourback">
+                </div>
+                <div class="fourbox">
+<img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/7l6bQfiLdrZSgHqWUaxcHI/74f3d4c817e5aae536cbd66c3cdc8da7/7l6bQfiLdrZSgHqWUaxcHI.jpg?w=3840&fm=webp" alt=""  class="fourback">                </div>
+                <div class="fourbox">
+<img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/1pdeyY9jS0CTqc3ykac5ca/60ec06d351c9cf71b615870b34bf331a/1pdeyY9jS0CTqc3ykac5ca.jpg?w=3840&fm=webp" alt="" class="fourback">                </div>
+                <div class="fourbox">
+<img src="https://cms-static-prod.ros.rockstargames.com/images/18izrhn535ym/33dtXeQECAzeleGcdEn3Pw/911aee091c2e1e509c83443791ca6fe7/33dtXeQECAzeleGcdEn3Pw.jpg?w=3840&fm=webp" alt=""  class="fourback">                </div>
+            </div>
+        </div>
+</body>
+
+</html>
